@@ -1,0 +1,6 @@
+{
+  "name": "ZEROONEFOUR — 014zone Streetwear & Archive",
+  "description": "Toko resmi streetwear dan arsip kurasi ZEROONEFOUR (zer014 / @014zone). Koleksi hoodie, knit sweater, polo, dan longsleeve original siap kirim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
